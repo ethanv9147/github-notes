@@ -1,6 +1,6 @@
 # github-notes 
 
-i.git -Git is a software that acts as a control systems which lets you easily track changes through certain things such as code 
+i.Git -Git is a software that acts as a control systems which lets you easily track changes through certain things such as code 
 
 ii.Github - Github is a software platform which used to efficiently track, store, and collaborate on certain pieces of code that can be applied to various things such as websites or even games. 
 
